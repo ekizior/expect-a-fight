@@ -1,0 +1,4 @@
+metric,groups,group_size,mean,total_var,within_var,within_over_total,rloo_resid_over_total,group_mean_resid_over_total,within_over_total_lo,within_over_total_hi,rloo_resid_over_total_lo,rloo_resid_over_total_hi
+return,64,8,0.569039,0.0800736,0.0425117,0.530908,0.606752,0.464544,0.429489,0.654201,0.490845,0.747658
+win,64,8,0.269531,0.197269,0.125,0.633651,0.724173,0.554445,0.526397,0.74966,0.601597,0.856754
+floor,64,8,39.9531,109.724,42.0547,0.383278,0.438032,0.335368,0.274687,0.557418,0.313928,0.63705

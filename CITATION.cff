@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or these models, please cite them as below."
+title: "Expect a Fight: Learning to Draft in Slay the Spire 2 with Imitation, PPO and Critic-Free Policy Gradients"
+version: 1.0.0
+date-released: 2026-12-08
+license: MIT
+authors:
+  - family-names: Kizior
+    given-names: Erik
+    email: ekizior@stanford.edu
+    affiliation: Stanford University
+abstract: >-
+  A card-drafting policy for Slay the Spire 2 at Ascension 10, built on the spire-mentor simulator. The
+  drafter makes every skippable card pick while spire-mentor's PPO champion makes all other run decisions
+  and Monte Carlo tree search plays the fights. It is trained by behavioral cloning and DAgger on the
+  champion's picks, then refined with PPO and with critic-free policy gradients from language-model RL
+  (GRPO, Dr. GRPO, RLOO, DAPO's Dynamic Sampling and Clip-Higher), three training runs per method. On
+  2,000 paired seeds, imitation matches the champion's 25.0% win rate and no RL method detectably improves
+  on it. Forked, paired playouts of every option at 541 uncertain picks show why: there the options' win
+  probabilities differ by a standard deviation of at most about 2.4 points.
+keywords:
+  - Slay the Spire
+  - reinforcement learning
+  - imitation learning
+  - policy gradients
+  - GRPO
+  - card drafting

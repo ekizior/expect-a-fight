@@ -1,0 +1,3 @@
+[submodule "spire-mentor"]
+	path = spire-mentor
+	url = https://github.com/tfriedel/spire-mentor.git

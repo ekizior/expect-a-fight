@@ -1,0 +1,10 @@
+{
+  "pairs": 1792,
+  "never_diverge": 56,
+  "first_divergence_index": {
+    "median": 3,
+    "p25": 1,
+    "p75": 6
+  },
+  "offers_differing_before_divergence": 0
+}

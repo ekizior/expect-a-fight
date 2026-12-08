@@ -1,0 +1,29 @@
+{
+  "arm": "dagger",
+  "bc_data": "runs/champion/bc-data",
+  "iterations": 4,
+  "rollout_seed_start": 400000000,
+  "rollout_seed_stride": 1000000,
+  "rollout_seeds": 1000,
+  "val_mod": 10,
+  "check_rows": 500,
+  "harness": {
+    "character": "Ironclad",
+    "ascension": 10,
+    "sims": 1000,
+    "boss_sims": 4000,
+    "act1": "roll"
+  },
+  "train": {
+    "dim": 192,
+    "n_layers": 3,
+    "n_heads": 4,
+    "epochs": 15,
+    "minibatch": 192,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "value_coef": 0.5,
+    "max_grad_norm": 5.0,
+    "seed": 0
+  }
+}

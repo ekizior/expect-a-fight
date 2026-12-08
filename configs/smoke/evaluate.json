@@ -1,0 +1,13 @@
+{
+  "arm": "smoke",
+  "drafter": "student",
+  "character": "Ironclad",
+  "ascension": 10,
+  "sims": 20,
+  "boss_sims": 40,
+  "act1": "roll",
+  "seed_start": 980000000,
+  "n_seeds": 4,
+  "procs": 4,
+  "checkpoint": "models/dagger.pt"
+}

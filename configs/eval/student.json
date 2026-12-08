@@ -1,0 +1,12 @@
+{
+  "arm": "student",
+  "drafter": "student",
+  "character": "Ironclad",
+  "ascension": 10,
+  "sims": 1000,
+  "boss_sims": 4000,
+  "act1": "roll",
+  "seed_start": 300000000,
+  "n_seeds": 2000,
+  "procs": 32
+}

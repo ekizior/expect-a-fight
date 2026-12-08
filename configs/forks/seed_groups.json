@@ -1,0 +1,14 @@
+{
+  "arm": "seed-groups",
+  "drafter": "student-sample",
+  "checkpoint": "models/dagger.pt",
+  "character": "Ironclad",
+  "ascension": 10,
+  "sims": 1000,
+  "boss_sims": 4000,
+  "act1": "roll",
+  "seed_start": 600000000,
+  "n_seeds": 64,
+  "group_size": 8,
+  "procs": 64
+}

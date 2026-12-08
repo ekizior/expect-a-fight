@@ -1,0 +1,20 @@
+{
+  "run": {
+    "arm": "forks-smoke",
+    "drafter": "student-sample",
+    "checkpoint": "models/dagger.pt",
+    "character": "Ironclad",
+    "ascension": 10,
+    "sims": 20,
+    "boss_sims": 40,
+    "act1": "roll",
+    "seed_start": 320000000,
+    "n_seeds": 2,
+    "procs": 4
+  },
+  "fork": {
+    "k": 2,
+    "close_p": 0.95,
+    "control_frac": 0.1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "arm": "champion",
+  "drafter": "champion",
+  "character": "Ironclad",
+  "ascension": 10,
+  "sims": 1000,
+  "boss_sims": 4000,
+  "act1": "roll",
+  "seed_start": 135000000,
+  "n_seeds": 1000,
+  "procs": 32
+}
